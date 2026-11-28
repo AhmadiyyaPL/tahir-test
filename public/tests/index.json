@@ -2,6 +2,23 @@
   "generated": "tools/validate.js — nicht von Hand bearbeiten",
   "tests": [
     {
+      "id": "czesc-2",
+      "file": "czesc-2.json",
+      "title": {
+        "pl": "Test — część II",
+        "en": "Test — Part II"
+      },
+      "items": 37,
+      "sections": 5,
+      "pointsMax": 40,
+      "manualMax": 4,
+      "subtitle": {
+        "pl": "Tahir Academy · Poziom 2",
+        "en": "Tahir Academy · Level 2"
+      },
+      "order": 2
+    },
+    {
       "id": "czesc-1",
       "file": "czesc-1.json",
       "title": {
