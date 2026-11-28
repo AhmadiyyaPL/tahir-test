@@ -5,7 +5,7 @@
 // Results are NOT sent from here; the page's outbox retries whenever it is open.
 // Bump VERSION only if you need to force-drop old caches; normal updates arrive by themselves.
 
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = 'ta-' + VERSION;
 const SHELL = [
   'index.html', 'lehrer.html', 'app.css', 'icon.svg', 'manifest.webmanifest', 'config.json',
